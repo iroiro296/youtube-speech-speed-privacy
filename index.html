@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>プライバシーポリシー — YouTube Speech Speed</title>
+<style>
+:root { --ink:#1c2b26; --muted:#566b62; --accent:#2a786e; --bg:#f3f7f5; --card:#fff; }
+* { box-sizing:border-box; }
+body { margin:0; font:16px/1.7 system-ui, "Hiragino Sans", "Noto Sans JP", sans-serif; color:var(--ink); background:linear-gradient(160deg,#e8f3ef,#f7faf8 40%,#eef2f0); min-height:100vh; }
+main { max-width:720px; margin:0 auto; padding:48px 20px 80px; }
+.card { background:var(--card); border:1px solid #c9d8d1; border-radius:16px; padding:32px 28px; box-shadow:0 8px 28px rgba(28,43,38,.06); }
+.brand { color:var(--accent); font-weight:700; font-size:14px; margin:0 0 8px; }
+h1 { font-size:28px; line-height:1.3; margin:0 0 8px; }
+h2 { font-size:18px; margin:28px 0 8px; }
+ul { padding-left:1.2em; }
+.meta, footer { color:var(--muted); font-size:14px; }
+a { color:var(--accent); }
+footer { margin-top:20px; font-size:13px; }
+code { font-size:0.92em; }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">YouTube Speech Speed</p>
+  <div class="card">
+    <h1>プライバシーポリシー — YouTube Speech Speed</h1>
+    <p class="meta">最終更新: 2026-12-27</p>
+
+    <p>YouTube Speech Speed（以下「本拡張機能」）は、利用者の端末内だけで動作します。開発者のサーバーへ利用者の情報を送ることはありません。</p>
+
+    <h2>収集する情報</h2>
+    <p>本拡張機能は、開発者や第三者へ送信する情報を収集しません。アカウント登録、広告、解析ツールもありません。</p>
+
+    <h2>端末内で扱う情報</h2>
+    <p>本拡張機能は、次の情報を利用者のブラウザ内だけで扱います。これらは開発者のサーバーへは送信されません。</p>
+    <ul>
+      <li>YouTube、Shorts、その他の HTML5 動画ページで、すでに読み込まれている音声。無音と発話を端末内で判定するために使います。</li>
+      <li>設定（有効／無効、通常速度、無音時の速度、無音の判定、HUD、ショートカット、表示言語など）。<code>chrome.storage</code> に保存します。</li>
+      <li>任意の調査用ログのオン／オフ。<code>chrome.storage.local</code> に保存します。</li>
+    </ul>
+    <p>音声サンプル、動画、字幕、ページのタイトル、URL、閲覧履歴、入力内容、ログイン情報は保存も送信もしません。音声の判定と再生速度の変更は、開いているタブの中で完結します。</p>
+    <p>設定はブラウザの拡張機能ストレージに保存します。Chrome の同期をオンにしている場合、設定が利用者自身の Chrome アカウント経由で同期されることがあります。この同期は Chrome の機能であり、開発者は設定を受け取りません。</p>
+
+    <h2>任意の調査用ログ</h2>
+    <p>設定の「調査用ログを記録」は初期状態でオフです。オンにした場合でも、記録するのは再生タイミングと判定用の数値だけです。音声、動画のタイトル、URL は含めません。ログはタブのメモリ上にあり、「ログを保存」を押したときだけ、利用者自身のダウンロードフォルダへ CSV として書き出します。どこにも送信しません。</p>
+
+    <h2>外部との通信</h2>
+    <p>本拡張機能は、開発者のサーバーや第三者の解析サービスへ通信しません。発話判定に使うモデルと実行ファイルは拡張機能に同梱されており、端末内で読み込みます。広告・解析ツール・外部スクリプトも使用しません。</p>
+
+    <h2>権限</h2>
+    <ul>
+      <li><code>storage</code> — 設定を保存するため</li>
+      <li><code>http://*/*</code> と <code>https://*/*</code> — YouTube 以外の HTML5 動画にも接続するため。事前にサイトを列挙できないため、すべての http / https ページを対象にしています。</li>
+    </ul>
+
+    <h2>データの削除</h2>
+    <p>拡張機能を削除すると、ブラウザ内に保存された設定も削除されます。調査用ログとして保存した CSV は、利用者のダウンロードフォルダにあるファイルなので、必要に応じて手動で削除してください。</p>
+
+    <h2>Limited Use</h2>
+    <p>本拡張機能が扱う情報の利用は、Chrome ウェブストアのユーザーデータポリシー（Limited Use の要件を含む）に従います。</p>
+    <p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+    <p>扱う情報は、本拡張機能の単一目的である「動画の無音部分を端末内で判定し、再生速度の変更または早送りだけを行う」ために使います。販売、広告、信用判断、その他この目的以外の利用はしません。</p>
+
+    <h2>変更</h2>
+    <p>本ポリシーを変更する場合は、このページを更新します。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>お問い合わせ: <a href="mailto:submura0229@gmail.com">submura0229@gmail.com</a></p>
+    <p class="meta">本拡張機能は Google および YouTube とは関係ありません。</p>
+  </div>
+  <footer>Chrome 拡張機能「YouTube Speech Speed」のプライバシーポリシーです。</footer>
+</main>
+</body>
+</html>
